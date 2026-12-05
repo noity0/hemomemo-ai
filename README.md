@@ -1,19 +1,26 @@
-# ☪ Hemomemo Ultra-People v5.0.0
+# ☪ Hemomemo Ultra-People v5.1.0
 
 **100% local Windows AI desktop app** by **Hafiz Muhammed Huzaifa Shamim (HMHS)**.
 No cloud AI, no AI-platform API, no Ollama, no external LLM — the app runs
 entirely on your own PC.
 
-## ⬇️ DIRECT DOWNLOAD (v5.0.0 — Latest)
+## ⬇️ DIRECT DOWNLOAD (v5.1.0 — Latest)
 
-### 📦 [Download HemomemoUltra-People-v5.0.0.zip](https://github.com/noity0/hemomemo-ai/releases/download/v5.0.0-people/HemomemoUltra-People-v5.0.0.zip)
+> GitHub har file par **2 GB limit** lagata hai, is liye poora (~2 GB) package
+> **2 parts** me hai. Dono parts download karein aur ek hi folder me rakhein.
 
-**Direct link:** https://github.com/noity0/hemomemo-ai/releases/download/v5.0.0-people/HemomemoUltra-People-v5.0.0.zip
+### 📦 Part 1: [HemomemoUltra-People-v5.1.0.zip.001](https://github.com/noity0/hemomemo-ai/releases/download/v5.1.0-people/HemomemoUltra-People-v5.1.0.zip.001)
 
-### 📦 Alternative Download (Complete Source + All Files)
-If the main download fails or you need all source files, use this complete version:
+**Direct link 1:** https://github.com/noity0/hemomemo-ai/releases/download/v5.1.0-people/HemomemoUltra-People-v5.1.0.zip.001
 
-**Direct link:** https://github.com/noity0/hemomemo-ai/releases/download/v5.0.0-people/hemomemo_ultra_people_20261205_143025.zip
+### 📦 Part 2: [HemomemoUltra-People-v5.1.0.zip.002](https://github.com/noity0/hemomemo-ai/releases/download/v5.1.0-people/HemomemoUltra-People-v5.1.0.zip.002)
+
+**Direct link 2:** https://github.com/noity0/hemomemo-ai/releases/download/v5.1.0-people/HemomemoUltra-People-v5.1.0.zip.002
+
+**Jorne ka tareeqa:** 7-Zip se Part 1 (`.zip.001`) par right-click → **7-Zip → Extract**.
+7-Zip khud dono parts jor kar extract karta hai. Ya cmd me:
+`copy /b HemomemoUltra-People-v5.1.0.zip.001 + HemomemoUltra-People-v5.1.0.zip.002 HemomemoUltra-People-v5.1.0.zip`
+— phir us zip par **Extract All**.
 
 ### 🔧 Download Troubleshooting
 
@@ -47,7 +54,7 @@ After downloading, verify your file:
 
 ## Quick start
 
-1. Download `HemomemoUltra-People-v5.0.0.zip` and extract it anywhere.
+1. Download `HemomemoUltra-People-v5.1.0.zip` and extract it anywhere.
 2. Keep `knowledge\`, `digitalbrain\` and `bin\` next to
    `Hemomemo-Ultra-People.exe`.
 3. Run `Hemomemo-Ultra-People.exe`. First start can take up to a minute.
@@ -72,7 +79,7 @@ the API page only when you want it, and **Server OFF** to stop it.
 | `VERSION.txt` | Version, owner and fingerprint |
 | `LICENSE` | HMHS Proprietary License |
 
-## What is new in v5.0.0
+## What is new in v5.1.0
 
 ### 1. The whole answer system was rebuilt
 
@@ -141,7 +148,7 @@ the app never downloads sacred text by itself.
 | Self-tests | `--selftest-server`, `--selftest-video`, `--selftest-ui` |
 
 > 🎮 **GameBot (Minecraft / PC agent): Coming soon.** It is not included in
-> the v5.0.0 release package. Nothing is downloaded or started in the
+> the v5.1.0 release package. Nothing is downloaded or started in the
 > background for it.
 
 ## QANOON (rules)

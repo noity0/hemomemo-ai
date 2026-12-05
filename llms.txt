@@ -39,8 +39,10 @@ processes by itself.
 ## Download
 
 - [Latest release](https://github.com/noity0/hemomemo-ai/releases/latest):
-  `HemomemoUltra-People-v5.0.0.zip` - EXE + `knowledge\` + `digitalbrain\`.
-  Extract anywhere and run `Hemomemo-Ultra-People.exe`.
+  `HemomemoUltra-People-v5.1.0.zip.001` + `.zip.002` (2 parts, GitHub 2 GB
+  per-file limit) - EXE + model + `knowledge\` + `digitalbrain\` + full folder.
+  Download both parts into one folder, extract Part 1 with 7-Zip, run
+  `Hemomemo-Ultra-People.exe`.
 - [All releases](https://github.com/noity0/hemomemo-ai/releases)
 
 ## Sites
