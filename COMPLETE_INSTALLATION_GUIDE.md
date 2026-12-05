@@ -1,204 +1,100 @@
-# Hemomemo Ultra-People v5.0.0 - Complete Installation Guide
+# Hemomemo Ultra-People v5.2.0 - Complete Installation Guide
 
-## 📦 Complete Zip Package
+## Package formats
 
-This guide explains how to use the complete Hemomemo Ultra-People zip package that contains all necessary files from A to Z.
+The complete app is published in **two official formats**. Both contain the
+same app folder (906 files / 98 folders, ~2.49 GiB extracted). Choose one.
 
-## 📋 Package Information
+| Format | Files | Download |
+|---|---|---|
+| **7z Ultra** (recommended) | `HemomemoUltra-People-v5.2.0.7z` — 1 file | [Direct 7z](https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.7z) |
+| **WinRAR** | `HemomemoUltra-People-v5.2.0.part1.rar` + `HemomemoUltra-People-v5.2.0.part2.rar` — **both required** | [Part 1](https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.part1.rar) · [Part 2](https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.part2.rar) |
 
-- **File Name:** `hemomemo_ultra_people_complete_YYYYMMDD_HHMMSS.zip`
-- **Size:** ~600MB
-- **Files:** 201+ files
-- **Format:** ZIP (compatible with all extraction tools)
+- **Main EXE:** `Hemomemo-Ultra-People.exe` (544,745,616 bytes)
+- **Extracted size:** ~2.49 GiB (exact bytes on the release page)
+- **Release page:** https://github.com/noity0/hemomemo-ai/releases/tag/v5.2.0-people
 
-## 📁 Package Contents
+> GitHub's green **Code → Download ZIP** button downloads source code only,
+> not the app. The app package is on GitHub Releases because the repo has a
+> 100 MB per-file limit.
 
-The zip file contains the complete Hemomemo Ultra-People folder structure:
+## Install with 7z Ultra (one file)
 
-### Core Files
-- `model/generate.py` - Main AI generation logic
-- `model/understand.py` - AI comprehension and understanding
-- `app/hemomemo_app.py` - Desktop application interface
-- `core/hub.py` - Core system hub
+1. Download `HemomemoUltra-People-v5.2.0.7z` (~2 GB, single file).
+2. Install free 7-Zip from https://www.7-zip.org/ if needed.
+3. Right-click the `.7z` → **7-Zip → Extract** to a folder such as
+   `D:\HemomemoUltra-People`.
+4. Open the extracted folder and double-click `Hemomemo-Ultra-People.exe`.
+5. First start can take up to a minute. If SmartScreen appears, choose
+   **More info → Run anyway**.
 
-### Directories
-- `model/` - AI models and logic
-- `app/` - Application interface
-- `core/` - Core system components
-- `data/` - Knowledge base and data files
-- `scripts/` - Utility and build scripts
-- `tests/` - Test files
-- `enhancements/` - Enhancement modules
+WinRAR can also extract `.7z` (tested): open the `.7z` in WinRAR and choose
+**Extract To**.
 
-### Documentation
-- `README.md` - Main documentation
-- `DOWNLOAD_TROUBLESHOOTING.md` - Download and installation guide
-- `COMPLETE_TROUBLESHOOTING_GUIDE.md` - Comprehensive troubleshooting
-- `LICENSE` - License information
+## Install with WinRAR (two parts)
 
-## 🚀 Installation Steps
+1. Download **both** `part1.rar` and `part2.rar`.
+2. Put both files in the **same folder** (e.g. `D:\Downloads\Hemomemo`).
+3. Do not rename them and do not delete `part2.rar`.
+4. Right-click `part1.rar` → **WinRAR → Extract to "HemomemoUltra-People\"**.
+5. WinRAR reads `part2.rar` automatically and combines the parts; no manual
+   joining is needed. Extract only part1.
+6. If you see **"part2.rar not found"** or **"archive is incomplete"**, the
+   parts are not in one folder or part2 is incomplete — download part2 again.
+7. 7-Zip can also extract the RAR parts: right-click `part1.rar` →
+   **7-Zip → Extract**. WinRAR is recommended.
 
-### Step 1: Download the Complete Zip
+## One-click helper
 
-1. Download the complete zip package from the official source
-2. Save it to a convenient location (e.g., Desktop)
-3. Verify the file using the provided verifier script
+`download-hemomemo.ps1` and `DOWNLOAD-HEMOMEMO.bat` are included. The script
+asks for 7z or WinRAR (2 parts), downloads the official release assets,
+verifies SHA-256, and extracts them. In WinRAR mode it downloads both parts
+into one folder, then extracts only part1 — the tool combines them.
 
-### Step 2: Verify the Zip File
-
-Use the included verifier script to ensure the zip file is complete:
-
-```bash
-python verify_zip.py path/to/your/download.zip
-```
-
-The verifier will check:
-- File size (~600MB)
-- Number of files (201+)
-- Essential files presence
-- Directory structure
-
-### Step 3: Extract the Zip File
-
-Choose one of these extraction methods:
-
-#### Method 1: Using 7-Zip (Recommended)
-1. Download and install 7-Zip from https://www.7-zip.org/
-2. Right-click the zip file
-3. Select "7-Zip" → "Extract Here"
-4. Navigate to the extracted folder
-
-#### Method 2: Using Windows Built-in Extraction
-1. Right-click the zip file
-2. Select "Extract All"
-3. Choose a destination folder
-4. Click "Extract"
-
-#### Method 3: Using PowerShell
 ```powershell
-Expand-Archive -Path "hemomemo_ultra_people_complete_*.zip" -DestinationPath "."
+powershell -ExecutionPolicy Bypass -File .\download-hemomemo.ps1
 ```
 
-### Step 4: Run the Application
+## Verify the download
 
-1. Navigate to the extracted folder
-2. Open Command Prompt or PowerShell in that folder
-3. Run the application:
-   ```bash
-   python app/hemomemo_app.py
-   ```
+Keep at least **7 GB free** (2 GB archive/parts + 2.5 GB extracted + temporary
+space). After downloading:
 
-### Step 5: First Run
-
-The first run may take up to a minute as the system initializes:
-- The AI model loads
-- Knowledge base indexes
-- System components initialize
-
-You'll see initialization messages, then the main interface will appear.
-
-## 🔧 Verification Tools
-
-### Zip File Verifier
-Use the included `verify_zip.py` script to verify any downloaded zip file:
-
-```bash
-python verify_zip.py your_file.zip
+```powershell
+Get-FileHash .\HemomemoUltra-People-v5.2.0.7z -Algorithm SHA256
+7z t .\HemomemoUltra-People-v5.2.0.7z
 ```
 
-### Download Helper
-Use the included `download_helper.py` script for reliable downloads:
+For WinRAR:
 
-```bash
-python download_helper.py path/to/your/download.zip
+```powershell
+Get-FileHash .\HemomemoUltra-People-v5.2.0.part1.rar -Algorithm SHA256
+Get-FileHash .\HemomemoUltra-People-v5.2.0.part2.rar -Algorithm SHA256
+rar t .\HemomemoUltra-People-v5.2.0.part1.rar
 ```
 
-## 🛠️ Troubleshooting
+`7z t` should report **Everything is Ok**; `rar t` should report **All OK**.
+Compare SHA-256 values with the release page:
+https://github.com/noity0/hemomemo-ai/releases/tag/v5.2.0-people
 
-### Common Issues
+## Run the built-in checks
 
-#### 1. Zip File Verification Fails
-**Problem:** The verifier shows missing files or directories
+From the extracted folder:
 
-**Solution:**
-1. Download the file again
-2. Check if the download was corrupted
-3. Try a different download source
+```powershell
+.\Hemomemo-Ultra-People.exe --selftest-server
+.\Hemomemo-Ultra-People.exe --selftest-ui
+.\Hemomemo-Ultra-People.exe --selftest-video
+```
 
-#### 2. Extraction Fails
-**Problem:** Cannot extract the zip file
+All three should exit with code **0**. The API server starts **OFF**; press
+**Server ON** in the app only when you want the local API at `127.0.0.1:8790`.
 
-**Solutions:**
-1. Use 7-Zip for extraction
-2. Run as administrator
-3. Try extracting to a different location
+## System requirements
 
-#### 3. Application Won't Start
-**Problem:** The application fails to start
+- Windows 10/11 (64-bit) recommended; Windows 7/8 may work but is not recommended
+- 4 GB RAM minimum, 8 GB recommended
+- 7 GB free disk space for download + extraction
+- No GPU required; optional GPU accelerates video rendering
 
-**Solutions:**
-1. Check if all files were extracted correctly
-2. Verify Python is installed (version 3.7+)
-3. Check system requirements
-
-#### 4. AI Performance Issues
-**Problem:** The AI is slow or unresponsive
-
-**Solutions:**
-1. Ensure sufficient RAM (4GB minimum, 8GB recommended)
-2. Close other applications
-3. Check for background processes
-
-### System Requirements
-
-- **Operating System:** Windows 10 or later
-- **RAM:** 4GB minimum, 8GB recommended
-- **Disk Space:** 1GB free space
-- **Python:** 3.7 or later (included in the package)
-- **Internet:** Required for initial download only
-
-## 📞 Support
-
-### Getting Help
-
-1. **Documentation:** Check the included README files
-2. **Troubleshooting Guide:** Refer to `COMPLETE_TROUBLESHOOTING_GUIDE.md`
-3. **Community:** Join discussions on GitHub
-4. **Issues:** Report problems on the GitHub issue tracker
-
-### Contact Information
-
-- **GitHub:** https://github.com/noity0/hemomemo-ai
-- **Email:** hafizmuhammedhuzaifashamim@gmail.com
-- **Website:** https://hemomemo-ai.netlify.app/
-
-## 🔄 Updates
-
-To update Hemomemo Ultra-People:
-
-1. Download the latest complete zip package
-2. Extract it to a new folder
-3. Your existing knowledge and settings will be preserved
-4. Run the updated application
-
-## 🎯 Tips for Best Performance
-
-1. **First Run:** Allow time for initialization (up to a minute)
-2. **Memory:** Close other applications for better AI performance
-3. **Storage:** Keep at least 1GB of free disk space
-4. **Network:** No internet connection is required during normal use
-
-## 📝 Notes
-
-- The application runs entirely offline after the initial download
-- No administrator rights are required
-- The application does not create startup entries or background processes
-- All data is stored locally on your computer
-
----
-
-## 🏆 Success!
-
-You now have a complete installation of Hemomemo Ultra-People v5.0.0 with all necessary files included. The AI system is ready to help you with questions in Roman Urdu or English.
-
-Enjoy using your local AI assistant!
+See `README.md`, `QANOON.md`, `OWNERSHIP.md` and `LICENSE` for full details.

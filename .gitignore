@@ -10,3 +10,14 @@ file_links/
 # Local scratch
 *.broken_backup.py
 *.log
+
+# Generated package/deploy snapshots (the real app lives on GitHub Releases)
+*.zip
+*.7z
+*.rar
+mountain_bike_demo.mp4
+hemomemo_distribution/
+hemomemo_*_package/
+hemomemo_v*_complete_*/
+netlify-deploy-*/
+test_extraction/

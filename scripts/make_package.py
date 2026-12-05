@@ -37,7 +37,7 @@ import time
 
 SRC = "D:\\DigitalBrain"
 DST = "D:\\HemomemoUltra-People"
-VERSION = "v5.1.0-people"
+VERSION = "v5.2.0-people"
 
 # copy hone wale poore folders (code) — andar se dev-filth chhaant ke
 COPY_DIRS = ["core", "harvest", "security", "server", "web", "agent", "tests",

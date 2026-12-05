@@ -1,155 +1,147 @@
-# ☪ Hemomemo Ultra-People v5.1.0
+# ☪ Hemomemo AI - Apna Dimagh (v5.2.0, 100% Local)
 
-**100% local Windows AI desktop app** by **Hafiz Muhammed Huzaifa Shamim (HMHS)**.
-No cloud AI, no AI-platform API, no Ollama, no external LLM — the app runs
-entirely on your own PC.
+**Apna AI, apne PC par.** Koi cloud AI nahi, koi AI-platform API nahi, koi
+Ollama nahi, koi bahar ka LLM nahi. Hemomemo AI ka dimagh, yaad aur ilm sab
+aap ke computer par rehte hain.
 
-## ⬇️ DIRECT DOWNLOAD (v5.1.0 — Latest)
+> ⚠️ GitHub ka green **Code → Download ZIP** button sirf source code (~15 MB)
+> deta hai — **app nahi**. Poora app neeche diye gaye release assets se
+> download karein. Is repo me koi fake/chhoti package ZIP nahi hai.
 
-> GitHub har file par **2 GB limit** lagata hai, is liye poora (~2 GB) package
-> **2 parts** me hai. Dono parts download karein aur ek hi folder me rakhein.
+**Direct 7z download (complete single file):**
+https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.7z
 
-### 📦 Part 1: [HemomemoUltra-People-v5.1.0.zip.001](https://github.com/noity0/hemomemo-ai/releases/download/v5.1.0-people/HemomemoUltra-People-v5.1.0.zip.001)
+[![Download 7z Ultra](https://img.shields.io/badge/DOWNLOAD-7z_Ultra_v5.2.0-2ea44f?style=for-the-badge&logo=github)](https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.7z)
+[![Download WinRAR Part 1](https://img.shields.io/badge/DOWNLOAD-WinRAR_Part_1_v5.2.0-0969da?style=for-the-badge&logo=github)](https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.part1.rar)
+[![Download WinRAR Part 2](https://img.shields.io/badge/DOWNLOAD-WinRAR_Part_2_v5.2.0-0969da?style=for-the-badge&logo=github)](https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.part2.rar)
 
-**Direct link 1:** https://github.com/noity0/hemomemo-ai/releases/download/v5.1.0-people/HemomemoUltra-People-v5.1.0.zip.001
+## Download v5.2.0 — do formats
 
-### 📦 Part 2: [HemomemoUltra-People-v5.1.0.zip.002](https://github.com/noity0/hemomemo-ai/releases/download/v5.1.0-people/HemomemoUltra-People-v5.1.0.zip.002)
+| Format | Files | Kis ke liye |
+|---|---|---|
+| **7z Ultra** (recommended) | `HemomemoUltra-People-v5.2.0.7z` — 1 file | Sab se chhota download; 7-Zip se extract |
+| **WinRAR** | `HemomemoUltra-People-v5.2.0.part1.rar` + `HemomemoUltra-People-v5.2.0.part2.rar` — **dono zaroori** | WinRAR users; 2-part download |
 
-**Direct link 2:** https://github.com/noity0/hemomemo-ai/releases/download/v5.1.0-people/HemomemoUltra-People-v5.1.0.zip.002
+**7z Ultra direct link:**
+https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.7z
 
-**Jorne ka tareeqa:** 7-Zip se Part 1 (`.zip.001`) par right-click → **7-Zip → Extract**.
-7-Zip khud dono parts jor kar extract karta hai. Ya cmd me:
-`copy /b HemomemoUltra-People-v5.1.0.zip.001 + HemomemoUltra-People-v5.1.0.zip.002 HemomemoUltra-People-v5.1.0.zip`
-— phir us zip par **Extract All**.
+**WinRAR Part 1:**
+https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.part1.rar
 
-### 🔧 Download Troubleshooting
+**WinRAR Part 2:**
+https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.part2.rar
 
-If you encounter download errors, try these solutions:
+**Latest release:** https://github.com/noity0/hemomemo-ai/releases/latest
 
-1. **Network Issues:**
-   - Check your internet connection
-   - Try downloading again in a few minutes
-   - Use a different network if available
+> **Repo me package kyun nahi?** GitHub repo me per-file limit 100 MB hai;
+> poora app ~2 GB ka hai. Is liye package **GitHub Releases** par rehta hai.
+> Repo sirf source code + docs rakhta hai. `.zip`, `.7z` aur `.rar` files
+> `.gitignore` me hain. Dono RAR parts bhi release assets hain — 100 MB
+> per-file limit ki wajah se repo me commit nahi ho sakte; helper script unhe
+> khud download karta hai. Har naya package purane package ko replace karta
+> hai (QANOON rule) — release par stale duplicate package nahi rehta.
 
-2. **Extraction Issues:**
-   - Use 7-Zip (recommended) for extraction
-   - Try right-clicking the zip file and selecting "Extract All"
-   - Use PowerShell: `Expand-Archive -Path "file.zip" -DestinationPath "."`
+---
 
-3. **File Size Issues:**
-   - Ensure you have at least 1GB of free disk space
-   - The complete version should be around 600MB
-   - If the file is smaller, it may be corrupted - download again
+## 🧰 Dono ZIP ko kaise extract karna hai?
 
-### 📋 Download Verification
+Neeche dono formats ke step-by-step tareeqe hain. Dono me **wahi mukammal app**
+hai — aap sirf ek format chunein.
 
-After downloading, verify your file:
-- File size should be around 600MB
-- The zip should contain 196+ files
-- Extracted folder should include all necessary components
+### 7z Ultra (1 file, recommended)
 
-- **Latest release:** https://github.com/noity0/hemomemo-ai/releases/latest
-- **Website:** https://hemomemo-ai.netlify.app/
-- **GitHub Pages:** https://noity0.github.io/hemomemo-ai/
+1. `HemomemoUltra-People-v5.2.0.7z` download karein (~2 GB, ek hi file).
+2. `.7z` par right-click → **7-Zip → Extract** (ya
+   `7z x HemomemoUltra-People-v5.2.0.7z`). Extract size ~2.49 GB; kam az kam
+   7 GB free disk rakhein. WinRAR bhi 7z extract kar leta hai (tested).
+3. `Hemomemo-Ultra-People.exe` double-click karein. Pehla start ek minute tak
+   le sakta hai. SmartScreen par **More info → Run anyway**.
+4. App Roman Urdu ya English samajhta hai. API server default **OFF** hai;
+   API page par **Server ON** dabane par hi `127.0.0.1:8790` chalta hai.
 
-## Quick start
+### WinRAR (2 parts)
 
-1. Download `HemomemoUltra-People-v5.1.0.zip` and extract it anywhere.
-2. Keep `knowledge\`, `digitalbrain\` and `bin\` next to
-   `Hemomemo-Ultra-People.exe`.
-3. Run `Hemomemo-Ultra-People.exe`. First start can take up to a minute.
-4. Ask in Roman Urdu or English.
+1. **Dono** files download karein: `part1.rar` **aur** `part2.rar`.
+2. Dono ko **ek hi folder** me rakhein (misal `D:\Downloads\Hemomemo`).
+3. Naam na badlein; `part2.rar` delete na karein.
+4. `part1.rar` par **right-click** → **WinRAR → Extract to
+   "HemomemoUltra-People\"**.
+5. WinRAR khud `part2.rar` utha kar poora folder bana dega. Extract hone par
+   `Hemomemo-Ultra-People.exe` milega.
+6. Error **"part2.rar not found"** / **"archive is incomplete"** aaye to dono
+   parts ek hi folder me nahi hain ya part2 adhoora hai — part2 dobara
+   download karein.
+7. WinRAR na ho to 7-Zip bhi `.rar` extract kar leta hai: `part1.rar` par
+   right-click → **7-Zip → Extract**. WinRAR recommended hai.
 
-No installation, no administrator rights, and no internet connection are
-required. The app does **not** create a Windows startup entry, scheduled task
-or background server. The API server starts **OFF**; press **Server ON** on
-the API page only when you want it, and **Server OFF** to stop it.
+### ⚡ One-click helper (dono parts khud download + extract)
 
-## Release files
+Repo me `download-hemomemo.ps1` aur `DOWNLOAD-HEMOMEMO.bat` hain. Ye script
+poochta hai: **1) 7z single** ya **2) WinRAR 2 parts**; phir download, SHA-256
+verify aur extract khud karta hai. RAR mode me dono parts ek hi folder me
+download hoti hain, phir sirf `part1.rar` extract hota hai — WinRAR/7-Zip
+part2 khud utha kar combine kar deta hai.
 
-| File / folder | Description |
-|---|---|
-| `Hemomemo-Ultra-People.exe` | Main desktop app (single-file build, ~520 MB) |
-| `knowledge\` | Pure Sunni Quran translations (246 editions) + 7 Sahih Hadith books in Arabic, English and Urdu (21 book files) + guard/source files |
-| `digitalbrain\` | Local Digital Brain manifest, identity and knowledge index |
-| `bin\ffmpeg.exe` | Local video encoder used by the video engine |
-| `README.md` | This file |
-| `QANOON.md` | Project rules and compliance |
-| `OWNERSHIP.md` | Ownership and anti-rebrand notice |
-| `VERSION.txt` | Version, owner and fingerprint |
-| `LICENSE` | HMHS Proprietary License |
+```powershell
+powershell -ExecutionPolicy Bypass -File .\download-hemomemo.ps1
+```
 
-## What is new in v5.1.0
+No installation, no administrator rights, no internet required. App Windows
+startup entry, scheduled task ya hidden background server nahi banata.
 
-### 1. The whole answer system was rebuilt
+## Package details
 
-The app now follows a real four-step path for every message:
+- Version: **v5.2.0**
+- 7z Ultra: `HemomemoUltra-People-v5.2.0.7z` — single file, ~2 GB
+- WinRAR: `HemomemoUltra-People-v5.2.0.part1.rar` +
+  `HemomemoUltra-People-v5.2.0.part2.rar` — dono zaroori
+- Extracted: **906 files / 98 folders**, ~2.49 GiB
+- Main EXE: `Hemomemo-Ultra-People.exe` — 544,745,616 bytes
+- Includes: `model\`, `knowledge\`, `digitalbrain\`, `data\`, `output\`,
+  `security\`, `README.md`, `QANOON.md`, `OWNERSHIP.md`, `VERSION.txt`,
+  `LICENSE`
+- Exact archive/part bytes + SHA-256 **release page** aur repo ki
+  `SHA256SUMS-v5.2.0.txt` me maujood hain.
 
-1. **Recognize** — normalizes Roman Urdu/English, typos and shorthand.
-2. **Understand** — a local layer (`model/comprehend.py`) finds the intent,
-   question type, real topic words, comparison sides and the correct flow.
-3. **Select and run the right flow** — social, owner, coding, math, video,
-   Quran/Hadith, knowledge retrieval or research.
-4. **Verify before answering** — the final answer must match the question.
-   Off-topic notes, half comparisons and unrelated learned pairs are rejected
-   instead of being pasted together.
+## Naya - v5.2.0 (2026-12-05)
 
-This fixes the root cause of bad answers, not just one example. For example,
-"queen harness vs deepseek harness" no longer returns an unrelated SQL/NoSQL
-note; if both sides are not confirmed locally, the app says so honestly.
+### 1. Do official package formats
 
-### 2. Real animated thinking bubble
+- **7z Ultra** — ek `.7z` file, sab se chhota download.
+- **WinRAR** — do `.rar` parts; dono parts zaroori hain, WinRAR khud jodta hai.
 
-The chat bubble animates while the real pipeline runs. It shows the actual
-stages reported by `chat_once(progress=...)` — understanding, memory search,
-reasoning, research, verification and learning. Stages that did not run are
-never displayed.
+Dono formats me **wahi mukammal app folder** hai (906 files / 98 folders).
+Naya package verify hone ke baad purana package release se hata diya jata hai.
 
-### 3. Farewell is not a greeting
+### 2. Version + docs consistency
 
-`bye`, `goodbye`, `Allah Hafiz`, `Khuda Hafiz` are handled as a distinct
-farewell intent with their own reply. `salam` remains a greeting.
+`VERSION.txt`, `QANOON.md`, READMEs, site aur release notes sab **v5.2.0**
+hain. Extraction steps, part handling, checksums aur disk-space requirements
+saaf likhe gaye hain.
 
-### 4. Safer local memory
+### 3. v5.1.0 ke answer-system fixes shamil hain
 
-Only answers that pass the topic/comparison gate are saved to learned memory.
-Polluted old pairs were quarantined in `data\quarantine\` (originals kept, not
-blindly deleted), so bad memories cannot keep producing bad answers.
+- Char marhala answer path: recognize → understand → select/run flow → verify.
+- Animated thinking bubble asli pipeline stages ke sath.
+- Farewell alag intent hai, greeting nahi.
+- Sirf verified answers learned memory me save hote hain; polluted pairs
+  `data\quarantine\` me rakhe gaye hain (delete nahi kiye).
+- Linking sirf app ke apne `digitalbrain\` folder tak.
+- Pure Sunni Quran/Hadith knowledge only.
+- Real local video generation; ffmpeg EXE ke andar embedded (alag
+  `bin\ffmpeg.exe` ki zaroorat nahi).
+- Coding requests fenced code blocks + Copy button.
 
-### 5. Linking stays local
+## Verification
 
-Auto-connect only looks at the app's own `digitalbrain\` folder. It does not
-scan other drives, UNC paths, junctions, network shares or other PCs.
-
-### 6. Pure Sunni knowledge
-
-Quran and Hadith content excludes Shia, Qadiyani/Ahmadi, Baha'i, Quranist and
-non-Muslim sources. Official links are kept for manual, owner-run fetching;
-the app never downloads sacred text by itself.
-
-### 7. Video and coding verified
-
-- The local video engine generates real moving MP4 files and varies output
-  between runs; ffmpeg is bundled in `bin\`.
-- Coding requests return fenced code blocks with a **Copy** button in the
-  desktop app.
-
-## Main powers
-
-| Power | How to use |
-|---|---|
-| Chat / knowledge | Ask normally in Roman Urdu or English |
-| Coding | e.g. `python code likho jo fibonacci calculate kare` |
-| Local video | Video tab, or `video banao <prompt>` in chat |
-| Video modify | Video tab → Modify with a new prompt |
-| Quran / Hadith | Ask a Quran/Hadith question; app uses local files only |
-| API server | API page → **Server ON** (manual, default OFF) |
-| Digital Brain link | Automatic local link to `digitalbrain\` |
-| Self-tests | `--selftest-server`, `--selftest-video`, `--selftest-ui` |
-
-> 🎮 **GameBot (Minecraft / PC agent): Coming soon.** It is not included in
-> the v5.1.0 release package. Nothing is downloaded or started in the
-> background for it.
+- `7z t HemomemoUltra-People-v5.2.0.7z` → **Everything is Ok**
+- `rar t HemomemoUltra-People-v5.2.0.part1.rar` → **All OK**
+- `--selftest-server` → exit code **0**
+- `--selftest-ui` → exit code **0**
+- `--selftest-video` → exit code **0**
+- EXE SHA-256:
+  `F5DE75B0A3975AC659C8F6ECA7A1191134C3EA1E13D1F4A453DDCFCFBF4A0991`
+  (original build se byte-identical)
 
 ## QANOON (rules)
 
@@ -158,26 +150,23 @@ the app never downloads sacred text by itself.
 - No cloud AI and no hidden background service.
 - Server OFF at startup; no Windows autostart is created.
 - Sacred text is read-only; editing requests are refused.
-- Answers are honest: when local knowledge cannot verify a claim, the app says
-  so instead of inventing one.
+- Answers are honest: jab local knowledge claim verify nahi kar sakti, app
+  jhoot nahi bolti.
+- Ek canonical package, do allowed formats (7z Ultra + WinRAR parts). Naya
+  package verify hone ke baad purana package replace karta hai.
 
-## Verification
+## Links
 
-The packaged EXE is checked with three headless self-tests:
-
-- `--selftest-server` — server OFF at startup, no autostart entry, ON/OFF works.
-- `--selftest-ui` — farewell/greeting routing, coding fence and Copy button.
-- `--selftest-video` — engine generate, modify and UI generation produce valid
-  MP4 files.
-
-The official build is sealed with the owner key and a tamper-evident manifest
-in `security\integrity.json`.
+- Repository: https://github.com/noity0/hemomemo-ai
+- Latest release: https://github.com/noity0/hemomemo-ai/releases/latest
+- Website: https://hemomemo-ai.netlify.app/
+- GitHub Pages: https://noity0.github.io/hemomemo-ai/
 
 ## Ownership
 
 **Owner / Creator:** Hafiz Muhammed Huzaifa Shamim (HMHS)
 **Fingerprint:** `HMHS-9865-76E6-8E7F`
-**License:** HMHS Proprietary License — All Rights Reserved.
+**License:** HMHS Proprietary License - All Rights Reserved.
 
 Copying, editing, rebranding, repackaging or redistributing the app, its
 Digital Brain, model weights, knowledge corpus or branding without written

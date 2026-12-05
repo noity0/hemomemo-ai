@@ -368,14 +368,14 @@ A complete zip package is now available that includes:
 3. Check that information sources are clearly distinguished
 
 ### 2. Test Download and Extraction
-1. Download the latest zip package
+1. Download the single .7z package
 2. Run the download helper script
 3. Verify all files are extracted correctly
 4. Check that the application starts properly
 
 ### 3. Validate File Integrity
-1. The zip should contain 196+ files
-2. File size should be around 600MB
+1. The zip should contain 902 files
+2. File size should be around 2 GB (2.49 GB extracted)
 3. All key folders should be present (model/, app/, core/, etc.)
 
 ## Contact Support
@@ -395,7 +395,7 @@ If you continue to experience issues:
 
 ## Quick Start
 
-1. Download the latest zip package
+1. Download the single .7z package
 2. Extract using the download helper script
 3. Run `python app/hemomemo_app.py`
 4. Ask questions in Roman Urdu or English

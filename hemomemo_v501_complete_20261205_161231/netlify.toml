@@ -1,8 +1,0 @@
-[build]
-  command = "echo 'Static site ready'"
-  publish = "."
-
-[redirects]
-  from = "/download"
-  to = "/hemomemo_ultra_people_full_20261205_154026.zip"
-  status = 301

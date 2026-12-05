@@ -32,7 +32,7 @@ _NOWIN = 0x08000000 if os.name == "nt" else 0  # CREATE_NO_WINDOW: koi cmd-windo
 
 SRC = "D:\\DigitalBrain"
 DST = "D:\\DigitalBrain\\build\\hemomemo_ai_desktop"  # 🔒 staging — users-folder me DUPLICATE nahi banega
-VERSION = "v5.1.0-desktop"
+VERSION = "v5.2.0-desktop"
 
 COPY_DIRS = ["core", "harvest", "security", "server", "web", "agent", "tests"]
 DATA_FILES = ["corpus.txt", "security_manifest.json",
