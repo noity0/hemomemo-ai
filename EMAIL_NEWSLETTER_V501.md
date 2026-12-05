@@ -1,10 +1,10 @@
-Subject: 🎉 Hemomemo Ultra-People v5.0.1 - Complete Universal Release!
+Subject: 🎉 Hemomemo Ultra-People v5.1.0 - Complete Universal Release!
 
 Dear Users,
 
-We're excited to announce the release of Hemomemo Ultra-People v5.0.1 - Complete Universal Package!
+We're excited to announce the release of Hemomemo Ultra-People v5.1.0 - Complete Universal Package!
 
-## What's New in v5.0.1
+## What's New in v5.1.0
 
 🚀 Major Improvements:
 - Complete Universal Package with all files from A to Z
@@ -50,6 +50,6 @@ Best regards,
 The Hemomemo Team
 
 ---
-Hemomemo Ultra-People v5.0.1
+Hemomemo Ultra-People v5.1.0
 Complete Universal Package
 https://github.com/noity0/hemomemo-ai

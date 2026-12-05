@@ -1,14 +1,14 @@
-# 🎉 Hemomemo Ultra-People v5.0.1 - Complete Universal Release!
+# 🎉 Hemomemo Ultra-People v5.1.0 - Complete Universal Release!
 
 ## 📦 Package Information
-- **Version:** v5.0.1 Complete Universal
+- **Version:** v5.1.0 Complete Universal
 - **Date:** 2026-12-05 16:12:53
 - **File:** hemomemo_ultra_people_full_20261205_*.zip
 - **Size:** ~0.6 MB (compressed from 3GB)
 - **Files:** 210+ files
 - **Platforms:** Windows, Linux, macOS
 
-## 🚀 What's New in v5.0.1
+## 🚀 What's New in v5.1.0
 
 ### Major Improvements
 - ✅ **Complete Universal Package** - All files from A to Z
@@ -100,7 +100,7 @@
 ## 🔄 Update Instructions
 
 ### From Previous Versions
-1. **Download** the latest v5.0.1 complete package
+1. **Download** the latest v5.1.0 complete package
 2. **Extract** to a new folder (preserves existing data)
 3. **Run** the updated application
 4. **Your existing knowledge** will be automatically preserved
@@ -153,10 +153,10 @@
 
 ## 🎉 Success!
 
-You now have a **complete installation** of Hemomemo Ultra-People v5.0.1 with **all necessary files** included. The AI system is ready to help you with questions in Roman Urdu or English.
+You now have a **complete installation** of Hemomemo Ultra-People v5.1.0 with **all necessary files** included. The AI system is ready to help you with questions in Roman Urdu or English.
 
 **Available everywhere: GitHub, Netlify, and direct download!**
 
 ---
-*Version 5.0.1 - Complete Universal Package*
+*Version 5.1.0 - Complete Universal Package*
 *All platforms supported: Windows, Linux, macOS*
