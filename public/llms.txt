@@ -1,64 +1,83 @@
 # Hemomemo AI
 
-> 100% local offline AI with its OWN brain (pure-NumPy 2-layer LSTM, 50M params (50,014,104),
-> dh1739) — NOT an LLM app, NO external model, NO AI-API, NO cloud, NO MCP-daemon.
-> Runs entirely on your PC (Windows 7 → 11). Owner: Hafiz Muhammad Huzaifa
-> Shamim (HMHS), Karachi. License: MIT.
+> 100% local offline AI desktop app for Windows.
+> Owner: Hafiz Muhammad Huzaifa Shamim (HMHS), Karachi.
+> License: HMHS Proprietary License - All Rights Reserved.
+> Version: 5.0.0 Ultra-People
 
 ## What is Hemomemo AI
 
 Hemomemo AI is a self-contained artificial intelligence desktop application
-that runs 100% locally on Windows 7 through 11 (64-bit). It is not an LLM
-wrapper, not a cloud service, and does not call OpenAI, Anthropic, Gemini,
-or any AI-platform API. It is a standalone app with its own 50M-parameter
-NumPy LSTM brain, its own memory, and its own knowledge corpus.
+that runs entirely on the user's PC. It is not an LLM wrapper, not a cloud
+service, and does not call OpenAI, Anthropic, Gemini, or any AI-platform API.
+It has its own pure-NumPy LSTM brain, its own memory, its own local knowledge
+corpus, and its own local video engine.
 
-### Core Systems
+The desktop app is `Hemomemo-Ultra-People.exe`. Keep `knowledge\` (pure Sunni
+Quran and Hadith data) and `digitalbrain\` (local brain manifest) next to it.
+No installer, no Python installation and no `.bat` launcher are required.
 
-- **50M-parameter 2-layer LSTM brain** — pure NumPy, no PyTorch/TensorFlow.
-- **20M-parameter Prompt Understanding System** — transformer architecture
-  for intent recognition, context analysis, entity extraction, complexity
-  scoring, and domain routing (social/math/code/hadith/quran/ilm/general).
-- **Flow Engine (24 archetypes, 42B+ combinations)** — deterministic query
-  routing: last-question priority, inverted index, Python snippets,
-  sacred-text routing.
-- **Ultra-Photoreal Video Engine** — ray tracing, material system,
-  subsurface scattering, atmospheric effects at 3840×2160. No FFmpeg.
-- **Minecraft GameBot** — MC-JOIN, chat-orders, duo mode, PC-eye control.
+The local API server at `127.0.0.1:8790` starts **OFF**. Press **Server ON**
+in the app to start it; **Server OFF** stops it. The app does **not** create
+Windows startup entries and does not run servers or other background
+processes by itself.
+
+### Core systems
+
+- **50M-parameter 2-layer LSTM brain** - pure NumPy, no PyTorch/TensorFlow.
+- **20M-parameter Prompt Understanding System** - local intent/context routing.
+- **Flow Engine** - local query routing over the built-in knowledge and memory.
+- **Local Digital Brain** - auto-connects only to the app's own
+  `digitalbrain\` folder. No external drive, UNC path, junction, network share
+  or other PC.
+- **Video engine** - 874 video types across 35 categories, 624 effects across
+  22 effect categories, 12 audio-reactive effects. Prompt-matched motion,
+  different output per generation, bundled local ffmpeg, MP4 download,
+  video modify. Maximum 5 minutes.
+- **Local API** - `127.0.0.1:8790`, per-user local key, manual Server ON/OFF.
 
 ## Download
 
-- [Latest desktop ZIP (~386 MB)](https://github.com/noity0/hemomemo-ai/releases/download/v4.2.1-people/HemomemoUltra-People.zip): full app (brain + corpus + GameBot + connection-hub + Flow Engine + Ultra-Photoreal Video + 20M Prompt Understanding System) - extract & run START-HEMOMO.bat, no install needed. The same link always serves the newest build (asset replaced on each release).
+- [Latest release](https://github.com/noity0/hemomemo-ai/releases/latest):
+  `HemomemoUltra-People-v5.0.0.zip` - EXE + `knowledge\` + `digitalbrain\`.
+  Extract anywhere and run `Hemomemo-Ultra-People.exe`.
 - [All releases](https://github.com/noity0/hemomemo-ai/releases)
 
 ## Sites
 
-- [GitHub Pages](https://noity0.github.io/hemomemo-ai/)
-- [Netlify mirror](https://hemomemo-ai.netlify.app/)
-- [Demo video: Mountain Bike](https://github.com/noity0/hemomemo-ai/releases/download/v4.2.1-people/mountain_bike_demo.mp4)
-- [Repo](https://github.com/noity0/hemomemo-ai)
+- [Official site](https://hemomemo-ai.netlify.app/)
+- [GitHub Pages mirror](https://noity0.github.io/hemomemo-ai/)
+- [Repository](https://github.com/noity0/hemomemo-ai)
 
-## Local API (127.0.0.1:8790 — sirf Hemomemo, koi AI-platform nahi)
-- Endpoints: `/health`, `/v1/info`, `/v1/models` (OpenAI-shape), `/v1/ch
-- Auth: `X-Hemomemo-Key` + `X-Hemomemo-Ts` (unix sec) + `X-Hemomemo-Nonce`
-  (ya `Authorization: Bearer`); ghalat key → 401, flood → 429, bad input → 400
-- Rate: 60 requests / 10-min window (shared, flood-guard)
+## Quran / Hadith purity
 
-## Powers (chat commands, all local or non-AI APIs)
-- `search <topic>` / `khojo <topic>`: web search — keyless DuckDuckGo by default; optional Google-CSE / Bing / Brave keys (search APIs only)
-- `deep research <topic>`: reads top pages itself, ranks sentences locally, report with sources [1][2]
-- `python <code>`: local Python code execution (15s timeout, 64KB output cap, net-guard injected)
-- `image banao <prompt>`: procedural image generation — pure math (NumPy+PIL): aurora / waves / rings / maze / particles / gradient; NO AI model
-- `canvas banao <naam>` / `canvas <naam> likho: ...` / `canvas list`: local document boards (+ PNG cards)
-- `gem list` / `gem use <naam>` / `gem banao <naam> role: ...`: custom assistants over the SAME local brain (Ustad, Coder, Rafiq, Reporter by default)
-- `mcp servers` / `mcp tools <srv>` / `mcp call <srv> <tool> {json}`: local stdio MCP tool-servers, opt-in config; AI-platform server configs are HARD-REJECTED
-- `inbox check` / `send email to X subject: ... body: ...`: Gmail read/send (imap 993 / smtp 587, app-password; password never logged)
-- `drive list|upload|download`, `doc read <id|naam>`: Google Workspace storage/docs (OAuth, non-AI APIs only)
+Only Sunni sources are kept: 246 pure Sunni Quran editions in 96 languages
+and 22 Hadith files. Shia, Qadiyani/Ahmadi, Baha'i, Quranist and non-Muslim
+sources/translations are excluded by `knowledge/purity.py`. Official links
+and manual fetch commands are in `knowledge/README.md`; nothing downloads
+automatically.
 
-## Law (qanoon)
-- The brain is 100% local: a pure-NumPy 2-layer LSTM (own checkpoints on disk) + retrieval over local Sawal:/Jawab: corpora + episodic memory. No tokens, no quotas, no external model.
-- HARD-BLOCKED forever: OpenAI, Anthropic, Gemini/generativelanguage, and every AI-platform API or cloud AI connection (net_guard: deny-by-default whitelist + banned-host regex, checked BEFORE allowlist).
-- Only non-AI APIs are permitted: web search, mail (Gmail), storage/docs (Drive/Docs), plus read-only knowledge sources (Wikipedia, Quran/Hadith APIs).
+## Local API (127.0.0.1:8790 - Hemomemo only, no AI-platform API)
+
+- Endpoints: `/health`, `/v1/info`, `/v1/models`, `/v1/chat`.
+- Auth: `X-Hemomemo-Key` + `X-Hemomemo-Ts` (unix seconds) + a fresh
+  `X-Hemomemo-Nonce`, or `Authorization: Bearer`.
+- Bad key -> 401, flood -> 429, bad input -> 400.
+
+## Law (QANOON)
+
+- The brain is 100% local: pure-NumPy LSTM checkpoints on disk + retrieval
+  over local corpora + episodic memory. No tokens, no quotas, no external
+  model, no cloud AI.
+- Hard-blocked forever: OpenAI, Anthropic, Gemini/generativelanguage, and
+  every AI-platform API or cloud AI connection.
+- Quran/Hadith text is read-only and is never edited or regenerated by the
+  chat model.
+- Integrity checks are tamper-evident, not absolute DRM. Official builds
+  carry the HMHS fingerprint `HMHS-9865-76E6-8E7F`.
 
 ## Architecture (short)
-input → L1 net-firewall → L2 input-guard → INTENT → memory (episodic.jsonl) + knowledge (corpus_big/*.txt) → reasoning loop (deterministic math for numbers) → composer (own LSTM) → L4 sacred-guard + L5 HMHZ secret-VM → answer. Game agent speaks its own Minecraft VarInt protocol (no SDK); QA suites run before every release.
+
+input -> local input guard -> intent -> memory + local knowledge -> reasoning
+-> composer (own LSTM) -> sacred-text guard -> answer. Video, chat, coding and
+API all run locally; the API server is user-controlled.
