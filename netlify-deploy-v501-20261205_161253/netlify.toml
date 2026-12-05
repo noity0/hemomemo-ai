@@ -1,0 +1,13 @@
+[build]
+  publish = "."
+  command = "echo 'Static site ready'"
+
+[[redirects]]
+  from = "/download"
+  to = "/hemomemo_ultra_people_full_*.zip"
+  status = 301
+
+[[redirects]]
+  from = "/github"
+  to = "https://github.com/noity0/hemomemo-ai/releases"
+  status = 301
