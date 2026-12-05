@@ -10,6 +10,37 @@ entirely on your own PC.
 
 **Direct link:** https://github.com/noity0/hemomemo-ai/releases/download/v5.0.0-people/HemomemoUltra-People-v5.0.0.zip
 
+### 📦 Alternative Download (Complete Source + All Files)
+If the main download fails or you need all source files, use this complete version:
+
+**Direct link:** https://github.com/noity0/hemomemo-ai/releases/download/v5.0.0-people/hemomemo_ultra_people_20261205_143025.zip
+
+### 🔧 Download Troubleshooting
+
+If you encounter download errors, try these solutions:
+
+1. **Network Issues:**
+   - Check your internet connection
+   - Try downloading again in a few minutes
+   - Use a different network if available
+
+2. **Extraction Issues:**
+   - Use 7-Zip (recommended) for extraction
+   - Try right-clicking the zip file and selecting "Extract All"
+   - Use PowerShell: `Expand-Archive -Path "file.zip" -DestinationPath "."`
+
+3. **File Size Issues:**
+   - Ensure you have at least 1GB of free disk space
+   - The complete version should be around 600MB
+   - If the file is smaller, it may be corrupted - download again
+
+### 📋 Download Verification
+
+After downloading, verify your file:
+- File size should be around 600MB
+- The zip should contain 196+ files
+- Extracted folder should include all necessary components
+
 - **Latest release:** https://github.com/noity0/hemomemo-ai/releases/latest
 - **Website:** https://hemomemo-ai.netlify.app/
 - **GitHub Pages:** https://noity0.github.io/hemomemo-ai/

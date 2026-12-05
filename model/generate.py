@@ -2298,11 +2298,24 @@ def chat_once(prompt: str, temperature: float = 0.5, max_new: int = None,
                 if _ver is not None and _ver.get("ok") is False:
                     _res = None          # U+1F50E verify FAIL -> research jawab manzoor
                 if _res:
-                    # 🧠🔗 COMBINE: dimagh-yaad + web-donon ka milap (brain sirf
-                    # web-nakla nahi — apna ilm bhi jorta hai, top qareeb ho to)
+                    # 🧠🔗 IMPROVED COMBINE: dimagh-yaad + web-donon ka sahi milap
                     if notes and top >= 0.28:
-                        _res = _res + " || Yaad-izafa: " + \
-                            re.sub(r"\s+", " ", str(notes[0]))[:160]
+                        # Extract key topics from prompt and notes
+                        prompt_topics = set(re.findall(r"[a-z]{2,}", prompt.lower()))
+                        note_topics = set(re.findall(r"[a-z]{2,}", notes[0].lower()))
+                        
+                        # Calculate topic overlap
+                        overlap = len(prompt_topics & note_topics)
+                        
+                        if overlap >= 2:  # At least 2 common topics
+                            # Create structured integration
+                            if overlap >= 3:  # Strong overlap
+                                _res = f"{_res}\n\nRelated information from my knowledge:\n{notes[0]}"
+                            else:  # Moderate overlap
+                                _res = f"{_res}\n\nAdditional context from my knowledge:\n{notes[0]}"
+                        else:
+                            # Minimal overlap, just mention the knowledge source
+                            _res = f"{_res}\n\nI've also checked my knowledge base for related information."
                     base, source, _res_done = _res, "live-research", True
         except Exception:
             pass
