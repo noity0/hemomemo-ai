@@ -1,0 +1,35 @@
+{
+  "name": "Hemomemo Ultra-People",
+  "version": "5.0.1",
+  "date": "2026-12-05T16:12:31.521230",
+  "description": "Complete Universal Package with all platforms",
+  "platforms": [
+    "windows",
+    "linux",
+    "macos"
+  ],
+  "files": {
+    "complete_zip": "hemomemo_ultra_people_full_*.zip",
+    "windows_package": "hemomemo_windows_package",
+    "linux_package": "hemomemo_linux_package",
+    "macos_package": "hemomemo_macos_package",
+    "distribution": "hemomemo_distribution",
+    "announcements": [
+      "ANNOUNCEMENT_GITHUB.md",
+      "ANNOUNCEMENT_SOCIAL.md"
+    ],
+    "documentation": [
+      "DEPLOYMENT_COMPLETE.md"
+    ]
+  },
+  "download_urls": {
+    "github": "https://github.com/noity0/hemomemo-ai/releases",
+    "direct": "hemomemo_ultra_people_full_*.zip",
+    "netlify": "https://hemomemo-ai.netlify.app/"
+  },
+  "support": {
+    "github": "https://github.com/noity0/hemomemo-ai",
+    "email": "hafizmuhammedhuzaifashamim@gmail.com",
+    "issues": "https://github.com/noity0/hemomemo-ai/issues"
+  }
+}

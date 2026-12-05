@@ -1,4 +1,4 @@
-BIG ANNOUNCEMENT: Hemomemo Ultra-People v5.0.0 Complete Full Release is HERE!
+BIG ANNOUNCEMENT: Hemomemo Ultra-People v5.0.1 Complete Full Release is HERE!
 
 What's included:
 - Complete 3GB folder compressed into single zip
@@ -23,4 +23,4 @@ How to get started:
 100% local AI - No cloud, no API, no external dependencies
 Support: hafizmuhammedhuzaifashamim@gmail.com
 
-#Hemomemo #AI #LocalAI #RomanUrdu #CompletePackage #v5.0.0
+#Hemomemo #AI #LocalAI #RomanUrdu #CompletePackage #v5.0.1

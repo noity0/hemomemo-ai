@@ -1,11 +1,11 @@
-# Hemomemo Ultra-People v5.0.0 - Complete Full Release
+# Hemomemo Ultra-People v5.0.1 - Complete Full Release
 
 ## Package Information
 - **File Name:** hemomemo_ultra_people_full_20261205_154026.zip
 - **Size:** 0.6 MB
 - **Files:** 210
 - **Date:** 2026-12-05 15:54:35
-- **Version:** v5.0.0 Complete Full
+- **Version:** v5.0.1 Complete Full
 
 ## What's New - Complete Full Version
 
@@ -97,7 +97,7 @@ To update Hemomemo Ultra-People:
 
 ## Success!
 
-You now have a **complete installation** of Hemomemo Ultra-People v5.0.0 with **all necessary files** included. The AI system is ready to help you with questions in Roman Urdu or English.
+You now have a **complete installation** of Hemomemo Ultra-People v5.0.1 with **all necessary files** included. The AI system is ready to help you with questions in Roman Urdu or English.
 
 **Available everywhere: GitHub, Netlify, and direct download!**
 
