@@ -6,9 +6,19 @@
 Ollama nahi, koi bahar ka LLM nahi. Hemomemo AI ka dimagh, yaad aur ilm sab
 aap ke computer par rehte hain.
 
-> ⚠️ GitHub ka green **Code → Download ZIP** button sirf source code (~15 MB)
-> deta hai — **app nahi**. Poora app neeche diye gaye release assets se
-> download karein. Is repo me koi fake/chhoti package ZIP nahi hai.
+> 🚨 **ZAROORI — Proper app sirf ZIP/7z/RAR package se milega**
+>
+> GitHub ka green **Code → Download ZIP** button **app NAHI deta**. Wo sirf
+> source code (~15 MB) hai — usme `Hemomemo-Ultra-People.exe`, model
+> checkpoints, knowledge aur digital brain **kuch bhi nahi** hota.
+> **Mukammal (proper) app sirf neeche diye gaye release packages se milta
+> hai.** Is repo me koi chhoti ya fake package ZIP nahi hai.
+
+| Kahan se download karein? | Size | Kya milta hai |
+|---|---|---|
+| ❌ Green **Code → Download ZIP** | ~15 MB | Sirf source code — **app nahi** |
+| ✅ **Release `.7z`** (recommended) | 2.11 GB | **Poora app**: EXE + model + knowledge + digital brain |
+| ✅ **Release `.rar`** (2 parts) | 2.14 GB | **Poora app**: EXE + model + knowledge + digital brain |
 
 **Direct 7z download (complete single file):**
 https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.7z
