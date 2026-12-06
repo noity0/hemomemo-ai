@@ -72,7 +72,7 @@ hai — aap sirf ek format chunein.
    parts ek hi folder me nahi hain ya part2 adhoora hai — part2 dobara
    download karein.
 7. WinRAR na ho to 7-Zip bhi `.rar` extract kar leta hai: `part1.rar` par
-   right-click → **7-Zip → Extract**. 7-Zip recommended hai.
+   right-click → **7-Zip → Extract**. WinRAR recommended hai.
 
 ### ⚡ One-click helper (dono parts khud download + extract)
 
