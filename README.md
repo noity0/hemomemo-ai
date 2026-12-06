@@ -1,11 +1,5 @@
 # ☪ Hemomemo AI - Apna Dimagh (v5.2.0, 100% Local)
 
-**Last updated:** 2026-12-06
-
-**Apna AI, apne PC par.** Koi cloud AI nahi, koi AI-platform API nahi, koi
-Ollama nahi, koi bahar ka LLM nahi. Hemomemo AI ka dimagh, yaad aur ilm sab
-aap ke computer par rehte hain.
-
 > 🚨 **ZAROORI — Proper app sirf ZIP/7z/RAR package se milega**
 >
 > GitHub ka green **Code → Download ZIP** button **app NAHI deta**. Wo sirf
@@ -22,6 +16,12 @@ aap ke computer par rehte hain.
 
 **Direct 7z download (complete single file):**
 https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.7z
+
+**Last updated:** 2026-12-06
+
+**Apna AI, apne PC par.** Koi cloud AI nahi, koi AI-platform API nahi, koi
+Ollama nahi, koi bahar ka LLM nahi. Hemomemo AI ka dimagh, yaad aur ilm sab
+aap ke computer par rehte hain.
 
 [![Download 7z Ultra](https://img.shields.io/badge/DOWNLOAD-7z_Ultra_v5.2.0-2ea44f?style=for-the-badge&logo=github)](https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.7z)
 [![Download WinRAR Part 1](https://img.shields.io/badge/DOWNLOAD-WinRAR_Part_1_v5.2.0-0969da?style=for-the-badge&logo=github)](https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.part1.rar)
