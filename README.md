@@ -1,5 +1,7 @@
 # ☪ Hemomemo AI - Apna Dimagh (v5.2.0, 100% Local)
 
+**Last updated:** 2026-12-06
+
 **Apna AI, apne PC par.** Koi cloud AI nahi, koi AI-platform API nahi, koi
 Ollama nahi, koi bahar ka LLM nahi. Hemomemo AI ka dimagh, yaad aur ilm sab
 aap ke computer par rehte hain.
