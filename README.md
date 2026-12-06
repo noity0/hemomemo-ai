@@ -17,10 +17,10 @@ https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUl
 
 ## Download v5.2.0 — do formats
 
-| Format | Files | Kis ke liye |
-|---|---|---|
-| **7z Ultra** (recommended) | `HemomemoUltra-People-v5.2.0.7z` — 1 file | Sab se chhota download; 7-Zip se extract |
-| **WinRAR** | `HemomemoUltra-People-v5.2.0.part1.rar` + `HemomemoUltra-People-v5.2.0.part2.rar` — **dono zaroori** | WinRAR users; 2-part download |
+| Format | Files | Size | Kis ke liye |
+|---|---|---|---|
+| **7z Ultra** (recommended) | `HemomemoUltra-People-v5.2.0.7z` — 1 file | **2,114,421,676 bytes** (2.11 GB) | Sab se chhota download; 7-Zip se extract |
+| **WinRAR** | `HemomemoUltra-People-v5.2.0.part1.rar` + `HemomemoUltra-People-v5.2.0.part2.rar` — **dono zaroori** | Part 1: **1,572,864,000 bytes** (1.57 GB)<br>Part 2: **570,992,563 bytes** (0.57 GB)<br>Total: **2,143,856,563 bytes** (2.14 GB) | WinRAR users; 2-part download |
 
 **7z Ultra direct link:**
 https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.7z
@@ -30,6 +30,11 @@ https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUl
 
 **WinRAR Part 2:**
 https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.part2.rar
+
+**Dono RAR parts ek saath (one click):** site se
+[DOWNLOAD-HEMOMEMO.bat](https://hemomemo-ai.netlify.app/DOWNLOAD-HEMOMEMO.bat)
+download karein — script dono parts ek hi folder me download karti hai, SHA-256
+verify karti hai aur phir extract kar deti hai (koi manual joining nahi).
 
 **Latest release:** https://github.com/noity0/hemomemo-ai/releases/latest
 
@@ -100,8 +105,30 @@ startup entry, scheduled task ya hidden background server nahi banata.
 - Includes: `model\`, `knowledge\`, `digitalbrain\`, `data\`, `output\`,
   `security\`, `README.md`, `QANOON.md`, `OWNERSHIP.md`, `VERSION.txt`,
   `LICENSE`
-- Exact archive/part bytes + SHA-256 **release page** aur repo ki
-  `SHA256SUMS-v5.2.0.txt` me maujood hain.
+- Exact archive/part bytes neeche SHA-256 table me hain; machine-readable
+  checksums repo ki `SHA256SUMS-v5.2.0.txt` me bhi hain.
+
+## SHA-256 checksums
+
+| File | SHA-256 |
+|---|---|
+| `HemomemoUltra-People-v5.2.0.7z` | `DA9C31C8B23F86D1F78FD648F89572A4E1A72DCD9CC532B511E7CD966348F72F` |
+| `HemomemoUltra-People-v5.2.0.part1.rar` | `206C749AFDB97192885FF4DABC5BCE39C64674448D3454EE1EF3DB1DCE94C364` |
+| `HemomemoUltra-People-v5.2.0.part2.rar` | `E76CF0C95630CF44095D3B5814246D6058945C7599E59601C19628D58A075F7A` |
+| `Hemomemo-Ultra-People.exe` | `F5DE75B0A3975AC659C8F6ECA7A1191134C3EA1E13D1F4A453DDCFCFBF4A0991` |
+
+Verify after download (PowerShell):
+
+```powershell
+Get-FileHash .\HemomemoUltra-People-v5.2.0.7z -Algorithm SHA256
+7z t .\HemomemoUltra-People-v5.2.0.7z
+
+Get-FileHash .\HemomemoUltra-People-v5.2.0.part1.rar -Algorithm SHA256
+Get-FileHash .\HemomemoUltra-People-v5.2.0.part2.rar -Algorithm SHA256
+rar t .\HemomemoUltra-People-v5.2.0.part1.rar
+```
+
+`7z t` → **Everything is Ok**, `rar t` → **All OK** aana chahiye.
 
 ## Naya - v5.2.0 (2026-12-05)
 
@@ -136,6 +163,9 @@ saaf likhe gaye hain.
 
 - `7z t HemomemoUltra-People-v5.2.0.7z` → **Everything is Ok**
 - `rar t HemomemoUltra-People-v5.2.0.part1.rar` → **All OK**
+- End-to-end extraction tests: 7z → 7-Zip **aur** WinRAR dono se
+  **906/906 files, 0 mismatch**; RAR parts → WinRAR **aur** 7-Zip dono se
+  **906/906 files, 0 mismatch** (extracted bytes source ke saath exact)
 - `--selftest-server` → exit code **0**
 - `--selftest-ui` → exit code **0**
 - `--selftest-video` → exit code **0**
