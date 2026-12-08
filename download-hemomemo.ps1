@@ -1,4 +1,4 @@
-# Hemomemo Ultra-People v5.2.0 - one-click downloader / extractor
+# Hemomemo Ultra-People v5.3.0 - one-click downloader / extractor
 # Usage:
 #   powershell -ExecutionPolicy Bypass -File .\download-hemomemo.ps1
 #   powershell -ExecutionPolicy Bypass -File .\download-hemomemo.ps1 -Mode 7z
@@ -6,8 +6,8 @@
 #
 # The script downloads the official GitHub Release assets, verifies SHA-256
 # against the published checksum list, and extracts them into one folder.
-# For WinRAR mode it downloads BOTH parts into the same folder, then extracts
-# only part1.rar; WinRAR/7-Zip combines the parts automatically.
+# It downloads BOTH parts into the same folder, then extracts only .7z.001 or
+# part1.rar; 7-Zip/WinRAR combines the parts automatically.
 
 [CmdletBinding()]
 param(
@@ -20,18 +20,20 @@ param(
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 
-$Release = 'https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people'
-$SumsUrl = 'https://raw.githubusercontent.com/noity0/hemomemo-ai/main/SHA256SUMS-v5.2.0.txt'
-$SevenZName = 'HemomemoUltra-People-v5.2.0.7z'
-$Rar1Name = 'HemomemoUltra-People-v5.2.0.part1.rar'
-$Rar2Name = 'HemomemoUltra-People-v5.2.0.part2.rar'
+$Release = 'https://github.com/noity0/hemomemo-ai/releases/download/v5.3.0-people'
+$SumsUrl = 'https://raw.githubusercontent.com/noity0/hemomemo-ai/main/SHA256SUMS-v5.3.0.txt'
+$SevenZ1Name = 'HemomemoUltra-People-v5.3.0.7z.001'
+$SevenZ2Name = 'HemomemoUltra-People-v5.3.0.7z.002'
+$Rar1Name = 'HemomemoUltra-People-v5.3.0.part1.rar'
+$Rar2Name = 'HemomemoUltra-People-v5.3.0.part2.rar'
 
 # Minimum sane sizes (bytes) - protects against an HTML error page saved as
 # a "download". Exact sizes are on the release page.
 $MinSizes = @{
-    $SevenZName = 1000000000
-    $Rar1Name   = 500000000
-    $Rar2Name   = 100000000
+    $SevenZ1Name = 1500000000
+    $SevenZ2Name = 300000000
+    $Rar1Name    = 1500000000
+    $Rar2Name    = 300000000
 }
 
 $BaseDir = if ($PSScriptRoot) { $PSScriptRoot } else { (Get-Location).Path }
@@ -106,8 +108,8 @@ function Assert-DiskSpace([string]$Path) {
     $drive = Get-PSDrive -Name $root.TrimEnd(':\') -ErrorAction SilentlyContinue
     if ($drive) {
         $freeGb = [math]::Round($drive.Free / 1GB, 2)
-        if ($freeGb -lt 7) {
-            throw "Only $freeGb GB free on $root. At least 7 GB is required (archive + extracted files + temporary space)."
+        if ($freeGb -lt 10) {
+            throw "Only $freeGb GB free on $root. At least 10 GB is required (archive + extracted files + temporary space)."
         }
         Write-Host "Free space on $root : $freeGb GB" -ForegroundColor DarkGray
     }
@@ -168,19 +170,25 @@ function Download-File([string]$Url, [string]$OutFile, [string]$Label) {
     }
 }
 
-function Extract-SevenZ([string]$Archive, [string]$Target) {
+function Extract-SevenZ([string]$Part1, [string]$Part2, [string]$Target) {
+    if (-not (Test-Path $Part1)) { throw "Missing $Part1" }
+    if (-not (Test-Path $Part2)) { throw "Missing $Part2 - both 7z parts are required." }
+    if ((Split-Path $Part1 -Parent) -ne (Split-Path $Part2 -Parent)) {
+        throw "Both 7z parts must be in the same folder."
+    }
+
     New-Item -ItemType Directory -Force -Path $Target | Out-Null
     $sevenZip = Find-SevenZip
     $winRar = Find-WinRar
     if ($sevenZip) {
-        Write-Step "Extracting with 7-Zip"
-        & $sevenZip x -y "-o$Target" $Archive
+        Write-Step "Extracting both 7z parts with 7-Zip (part2 is read automatically)"
+        & $sevenZip x -y "-o$Target" $Part1
         if ($LASTEXITCODE -ne 0) { throw "7-Zip extraction failed (exit $LASTEXITCODE)." }
         return
     }
     if ($winRar) {
-        Write-Step "Extracting with WinRAR (7z is supported)"
-        & $winRar x -y $Archive "$Target\"
+        Write-Step "Extracting both 7z parts with WinRAR (7z is supported)"
+        & $winRar x -y $Part1 "$Target\"
         if ($LASTEXITCODE -ne 0) { throw "WinRAR extraction failed (exit $LASTEXITCODE)." }
         return
     }
@@ -218,7 +226,7 @@ function Show-Result([string]$Target) {
     Write-Host ''
     if ($exe) {
         Write-Host "DONE. App EXE: $($exe.FullName)" -ForegroundColor Green
-        Write-Host "Double-click the EXE. First start can take up to a minute." -ForegroundColor Green
+        Write-Host "Double-click the EXE. Start is fast; the local brain loads when you send your first message." -ForegroundColor Green
         Write-Host "SmartScreen: More info -> Run anyway (the app is not store-signed)." -ForegroundColor DarkGray
     } else {
         Write-Host "Extraction finished, but Hemomemo-Ultra-People.exe was not found under $Target." -ForegroundColor Yellow
@@ -229,13 +237,13 @@ function Show-Result([string]$Target) {
 
 # --- main ---------------------------------------------------------------
 Write-Host ''
-Write-Host 'Hemomemo Ultra-People v5.2.0' -ForegroundColor White
+Write-Host 'Hemomemo Ultra-People v5.3.0' -ForegroundColor White
 Write-Host '100% local AI - official downloader' -ForegroundColor DarkGray
 Write-Host ''
 
 if ($Mode -eq 'menu') {
     Write-Host 'Choose a package format:' -ForegroundColor White
-    Write-Host '  1) 7z Ultra  - 1 complete file (recommended, smallest)'
+    Write-Host '  1) 7z Ultra  - 2 parts, both required (recommended, smallest)'
     Write-Host '  2) WinRAR    - 2 parts, both required (auto-combined on extract)'
     $choice = Read-Host 'Enter 1 or 2'
     switch ($choice.Trim()) {
@@ -250,10 +258,15 @@ New-Item -ItemType Directory -Force -Path $ArchiveDir | Out-Null
 Assert-DiskSpace (Join-Path $ArchiveDir 'x')
 
 if ($Mode -eq '7z') {
-    $archive = Join-Path $ArchiveDir $SevenZName
-    Download-File "$Release/$SevenZName" $archive '7z Ultra package'
-    Extract-SevenZ $archive $Dest
-    if ($RemoveArchive) { Remove-Item $archive -Force -ErrorAction SilentlyContinue }
+    $part1 = Join-Path $ArchiveDir $SevenZ1Name
+    $part2 = Join-Path $ArchiveDir $SevenZ2Name
+    Download-File "$Release/$SevenZ1Name" $part1 '7z part 1'
+    Download-File "$Release/$SevenZ2Name" $part2 '7z part 2'
+    Extract-SevenZ $part1 $part2 $Dest
+    if ($RemoveArchive) {
+        Remove-Item $part1 -Force -ErrorAction SilentlyContinue
+        Remove-Item $part2 -Force -ErrorAction SilentlyContinue
+    }
 } else {
     $part1 = Join-Path $ArchiveDir $Rar1Name
     $part2 = Join-Path $ArchiveDir $Rar2Name

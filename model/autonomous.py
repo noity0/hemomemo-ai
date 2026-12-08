@@ -883,16 +883,16 @@ def compose_social(intent: dict) -> dict:
                 "verified": True, "steps": ["SAMAJH: social greet (typo/elongation-fold) → adab compose"],
                 "facts_vs_assumptions": [{"claim": "local greeting knowledge", "status": "fact"}],
                 "uncertainty": None, "sources": ["identity-adab"]}
+    if social == "how":
+        text = ("Main theek hoon, Alhamdulillah — aap kaise hain? "
+                "Bataiye, kis cheez me madad karun?")
+        return {"answer": text, "confidence": _rule_conf(text, 0.94), "source": "adab", "kind": "chit-chat",
+                "verified": True, "steps": ["SAMAJH: hal-chaal detected → adab compose"],
+                "facts_vs_assumptions": [{"claim": "local hal-chaal knowledge", "status": "fact"}],
+                "uncertainty": None, "sources": ["identity-adab"]}
     if social == "farewell":
-        _tail = ""
-        try:
-            from model.feelings import greeting_tail as _gt2
-            _tail = _gt2()
-        except Exception:
-            _tail = ""
-        text = ("Allah hafiz! Aap ka waqt shukriya — jab bhi aap ka darwaza kholegi, "
-                "phir milenge, InshaAllah. Allah aap ko raahnuma banaye. 🌙")
-        text += _tail
+        text = ("Allah hafiz! Aap ka waqt shukriya. Phir milenge, InshaAllah. "
+                "Allah aap ko raahnuma banaye. 🌙")
         return {"answer": text, "confidence": _rule_conf(text, 0.94), "source": "adab", "kind": "chit-chat",
                 "verified": True, "steps": ["SAMAJH: farewell detected (byee/bye/gn/Allah hafiz) → adab compose"],
                 "facts_vs_assumptions": [{"claim": "local farewell knowledge", "status": "fact"}],
@@ -939,12 +939,12 @@ def compose_social(intent: dict) -> dict:
 
 def compose_identity(q: str) -> dict:
     ans, src, sc = owner_answer(q)
-    text = ans or ("Mere owner Hafiz Muhammed Huzaifa Shamim hain — 17 saal, DJ Science "
-                   "College Karachi, Iskaan Residency Block L Karachi. Aur aap (Hemomemo AI) "
+    text = ans or ("Mere owner Hafiz Muhammed Huzaifa Shamim hain - 17 saal, DJ Science "
+                   "College Karachi. Aur aap (Hemomemo AI) "
                    "yeh poora dimagh unhone banaya hai.")
     return {"answer": text, "confidence": _rule_conf(text, 0.92), "source": "owner", "kind": "identity",
             "verified": True, "steps": ["owner data local read"],
-            "facts_vs_assumptions": [{"claim": "owner name/age/college/residence",
+            "facts_vs_assumptions": [{"claim": "owner name/age/college",
                                      "status": "fact"}],
             "uncertainty": None, "sources": ["owner_data"]}
 

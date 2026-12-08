@@ -1,21 +1,122 @@
-MIT License
-
+HEMOMEMO AI - PROPRIETARY LICENSE (FUTURE VERSIONS)
 Copyright (c) 2026 Hafiz Muhammed Huzaifa Shamim (HMHS)
+All Rights Reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This package contains material under more than one license. Read this file
+together with LICENSE-MIT and THIRD_PARTY_LICENSES.md.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. SCOPE AND LICENSE TRANSITION
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+   a) This license applies to original HMHS material first published after
+      Hemomemo AI v5.2.0, and to the proprietary selection, arrangement and
+      packaging of the official distribution, to the extent permitted by law.
+
+   b) Hemomemo AI v5.2.0 and earlier versions were released under the MIT
+      License. That grant is permanent and is not revoked, withdrawn or
+      replaced by this license. A copy of the MIT License is in LICENSE-MIT.
+      Recipients of those versions may continue to exercise all rights
+      granted by the MIT License for that material.
+
+   c) Third-party components are not owned by HMHS and are not licensed under
+      this file. They remain under their own licenses. See
+      THIRD_PARTY_LICENSES.md and the licenses/ folder.
+
+   d) Quran translations, Hadith translations and other third-party text or
+      data are not claimed as HMHS original work. HMHS claims only its own
+      original compilation, filtering, integration and software.
+
+   e) If any provision of this license conflicts with an applicable
+      third-party license or a prior MIT grant, that third-party license or
+      prior grant controls for the material it covers.
+
+2. LIMITED PERMISSION FOR PROPRIETARY MATERIAL
+
+   Subject to this license, you may download and run the official unmodified
+   package for your own personal, non-commercial use on your own computer.
+   No other rights are granted for HMHS proprietary material.
+
+3. PROHIBITED ACTIONS FOR PROPRIETARY MATERIAL
+
+   No one is allowed to copy, modify, rebrand, rename, resell, redistribute,
+   or remove the HMHS attribution from this software or its Digital Brain
+   without written permission from the owner. This sentence applies to HMHS
+   proprietary material only and does not restrict rights under the MIT
+   License or any third-party license.
+
+   Without prior written permission from the owner, you may NOT, with respect
+   to HMHS proprietary material:
+
+   a) copy, reproduce, publish, upload, share, distribute, sublicense, sell,
+      rent, lease or otherwise make it available to anyone;
+
+   b) modify, adapt, translate, patch, decompile, disassemble, reverse
+      engineer or create derivative works from it;
+
+   c) rebrand, rename, re-sign, repackage or present it as your own product
+      or as the product of any other person or company;
+
+   d) remove, hide, alter or replace any copyright notice, owner name, HMHS
+      fingerprint, watermark, integrity seal, license notice or attribution;
+
+   e) use it to train, fine-tune or build any other AI model, dataset or
+      product;
+
+   f) use it for commercial purposes, paid services, or any unlawful purpose.
+
+   This section does not apply to material covered by the MIT License or by a
+   third-party license. Those licenses control their own material.
+
+4. OWNERSHIP
+
+   HMHS original code, architecture, trained model weights, original corpus
+   selection, video engine, audio engine, documentation, name, logo and
+   fingerprint are and remain the exclusive property of Hafiz Muhammed
+   Huzaifa Shamim (HMHS). No ownership, title or intellectual-property rights
+   in HMHS proprietary material are transferred to you. This license grants
+   only the limited permission in Section 2.
+
+   HMHS does not claim ownership of third-party components or of Quran/Hadith
+   translations and other third-party text/data.
+
+5. THIRD-PARTY COMPONENTS AND SACRED TEXT
+
+   The package includes third-party software and third-party sacred-text
+   translations. Their licenses and source terms are listed in
+   THIRD_PARTY_LICENSES.md and knowledge/SOURCES.md. Nothing in this license
+   grants you rights to those materials, and nothing in this license restricts
+   rights you may have under their licenses. You are responsible for complying
+   with those licenses and terms.
+
+6. TAMPER EVIDENCE
+
+   Official packages contain a cryptographic ownership manifest and HMHS
+   fingerprint. If the manifest, owner name, attribution or watermark is
+   changed, the package is no longer an official HMHS build. The owner may
+   publish a list of official hashes and take legal action against
+   unauthorized copies.
+
+7. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE OWNER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+8. TERMINATION
+
+   Any violation of this license automatically terminates your permission
+   to use HMHS proprietary material. It does not terminate any MIT or
+   third-party license rights, which remain in force according to their terms.
+
+9. CONTACT
+
+   For permission, licensing or takedown requests:
+   Hafiz Muhammed Huzaifa Shamim (HMHS)
+   Email: laptopshampoo@gmail.com
+   Official site: https://hemomemo-ai.netlify.app
+   Official repo: https://github.com/noity0/hemomemo-ai
+
+This is a proprietary license for future HMHS material, not legal advice. It
+does not revoke the MIT License under which v5.2.0 and earlier versions were
+published. The owner may update this license in future official releases.

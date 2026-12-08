@@ -1,0 +1,8 @@
+v5.3.0 Ultra-People
+874 video types / 35 categories / 624 effects / 22 effect categories / 12 audio effects
+Owner: Hafiz Muhammed Huzaifa Shamim (HMHS)
+Owner details first recorded: 2026-11-08 (commit a3a778e)
+Fingerprint: HMHS-9865-76E6-8E7F
+License: HMHS Proprietary License for future versions; v5.2.0 and earlier MIT
+Third-party notices: THIRD_PARTY_LICENSES.md
+Anti-rebrand: No one is allowed to copy, modify, rebrand, rename, resell, redistribute, or remove the HMHS attribution from this software or its Digital Brain without written permission from the owner. Prior MIT grants (v5.2.0 and earlier) and third-party licenses are not restricted by this notice.

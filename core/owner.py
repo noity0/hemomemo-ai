@@ -17,12 +17,16 @@ if getattr(sys, "frozen", False):
 else:
     ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OWNER_PATH = os.path.join(ROOT, "owner_data.txt")
+if not os.path.exists(OWNER_PATH):
+    _MEI = getattr(sys, "_MEIPASS", "")
+    if _MEI and os.path.exists(os.path.join(_MEI, "owner_data.txt")):
+        OWNER_PATH = os.path.join(_MEI, "owner_data.txt")
 
 # 📄 Yeh details owner_data.txt me likhi hain (link: usi file ki sachi copy)
 NAME = "Hafiz Muhammed Huzaifa Shamim"
 AGE = 17
 COLLEGE = "DJ Science College, Karachi"
-RESIDENCE = "Iskaan Residency Block L, Karachi"
+RESIDENCE = "Karachi (exact address private)"
 FUTURE = "shayad qareebi dinon me doosri jagah shift hona"
 SEARCH_URL = (
     "https://www.google.com/search?q=Hafiz+Muhammed+Huzaifa+Shamim")
@@ -38,15 +42,14 @@ OWNER_QA = (
     ("owner ki umaar kya hai",
      "Mere owner Hafiz Muhammed Huzaifa Shamim ki umaar 17 saal hai."),
     ("owner kahan parhte hain",
-     "Mere owner DJ Science College, Karachi me parhte hain, aur Iskaan "
-     "Residency Block L, Karachi me rehte hain."),
+     "Mere owner DJ Science College, Karachi me parhte hain."),
     ("humhs kisne banaya",
      "Mere owner (Hafiz Muhammed Huzaifa Shamim ne) https://hmhsgame.netlify.app "
      "site banaya - jiska naam HMHS Game hai. Email: laptopshampoo@gmail.com. "
      "Instagram: huzaifa_464."),
     ("huzaifa shamim kaun hai",
-     "Hafiz Muhammed Huzaifa Shamim mere owner hain — 17 saal, DJ Science "
-     "College Karachi, Iskaan Residency Block L."),
+     "Hafiz Muhammed Huzaifa Shamim mere owner hain - 17 saal, DJ Science "
+     "College Karachi."),
 )
 
 
@@ -58,7 +61,9 @@ def owner_file_exists() -> bool:
 def owner_dict() -> dict:
     """Owner ka pura data dict me (file-existence ki sachi intesab ke sath)."""
     return {
-        "file": os.path.relpath(OWNER_PATH, ROOT),
+        "file": (os.path.relpath(OWNER_PATH, ROOT)
+                 if os.path.abspath(OWNER_PATH).startswith(ROOT + os.sep)
+                 else "owner_data.txt"),
         "file_exists": owner_file_exists(),
         "name": NAME,
         "age": AGE,

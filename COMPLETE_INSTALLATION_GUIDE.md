@@ -1,35 +1,38 @@
-# Hemomemo Ultra-People v5.2.0 - Complete Installation Guide
+# Hemomemo Ultra-People v5.3.0 - Complete Installation Guide
 
 ## Package formats
 
 The complete app is published in **two official formats**. Both contain the
-same app folder (906 files / 98 folders, ~2.49 GiB extracted). Choose one.
+same app folder (840 files / 82 folders, ~3.02 GiB extracted). Choose one.
 
 | Format | Files | Download |
 |---|---|---|
-| **7z Ultra** (recommended) | `HemomemoUltra-People-v5.2.0.7z` — 1 file | [Direct 7z](https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.7z) |
-| **WinRAR** | `HemomemoUltra-People-v5.2.0.part1.rar` + `HemomemoUltra-People-v5.2.0.part2.rar` — **both required** | [Part 1](https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.part1.rar) · [Part 2](https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.part2.rar) |
+| **7z Ultra** (recommended) | `HemomemoUltra-People-v5.3.0.7z.001` + `.7z.002` — **both required** | [Part 1](https://github.com/noity0/hemomemo-ai/releases/download/v5.3.0-people/HemomemoUltra-People-v5.3.0.7z.001) · [Part 2](https://github.com/noity0/hemomemo-ai/releases/download/v5.3.0-people/HemomemoUltra-People-v5.3.0.7z.002) |
+| **WinRAR** | `HemomemoUltra-People-v5.3.0.part1.rar` + `HemomemoUltra-People-v5.3.0.part2.rar` — **both required** | [Part 1](https://github.com/noity0/hemomemo-ai/releases/download/v5.3.0-people/HemomemoUltra-People-v5.3.0.part1.rar) · [Part 2](https://github.com/noity0/hemomemo-ai/releases/download/v5.3.0-people/HemomemoUltra-People-v5.3.0.part2.rar) |
 
-- **Main EXE:** `Hemomemo-Ultra-People.exe` (544,745,616 bytes)
-- **Extracted size:** ~2.49 GiB (exact bytes on the release page)
-- **Release page:** https://github.com/noity0/hemomemo-ai/releases/tag/v5.2.0-people
+- **Main EXE:** `Hemomemo-Ultra-People.exe` (97,545,424 bytes)
+- **Standalone Brain build:** `dist\Hemomemo-Ultra-Brain.exe` — not the main app
+- **Extracted size:** ~3.02 GiB (exact bytes on the release page)
+- **Release page:** https://github.com/noity0/hemomemo-ai/releases/tag/v5.3.0-people
 
 > GitHub's green **Code → Download ZIP** button downloads source code only,
 > not the app. The app package is on GitHub Releases because the repo has a
 > 100 MB per-file limit.
 
-## Install with 7z Ultra (one file)
+## Install with 7z Ultra (two parts)
 
-1. Download `HemomemoUltra-People-v5.2.0.7z` (~2 GB, single file).
-2. Install free 7-Zip from https://www.7-zip.org/ if needed.
-3. Right-click the `.7z` → **7-Zip → Extract** to a folder such as
-   `D:\HemomemoUltra-People`.
-4. Open the extracted folder and double-click `Hemomemo-Ultra-People.exe`.
-5. First start can take up to a minute. If SmartScreen appears, choose
+1. Download **both** `HemomemoUltra-People-v5.3.0.7z.001` and `.7z.002`
+   (~2.47 GiB total).
+2. Put both parts in the **same folder**. Do not rename or delete part2.
+3. Install free 7-Zip from https://www.7-zip.org/ if needed.
+4. Right-click `.7z.001` → **7-Zip → Extract** to a folder such as
+   `D:\HemomemoUltra-People`. 7-Zip reads part2 automatically.
+5. Open the extracted folder and double-click `Hemomemo-Ultra-People.exe`.
+6. Start is fast; the local brain loads when you send your first message. If SmartScreen appears, choose
    **More info → Run anyway**.
 
-WinRAR can also extract `.7z` (tested): open the `.7z` in WinRAR and choose
-**Extract To**.
+WinRAR can also extract the 7z parts (tested): open `.7z.001` in WinRAR and
+choose **Extract To**.
 
 ## Install with WinRAR (two parts)
 
@@ -47,9 +50,9 @@ WinRAR can also extract `.7z` (tested): open the `.7z` in WinRAR and choose
 ## One-click helper
 
 `download-hemomemo.ps1` and `DOWNLOAD-HEMOMEMO.bat` are included. The script
-asks for 7z or WinRAR (2 parts), downloads the official release assets,
-verifies SHA-256, and extracts them. In WinRAR mode it downloads both parts
-into one folder, then extracts only part1 — the tool combines them.
+asks for 7z (2 parts) or WinRAR (2 parts), downloads both official release
+assets into one folder, verifies SHA-256, and extracts them. It opens `.7z.001`
+or `part1.rar` only — the tool combines the parts automatically.
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\download-hemomemo.ps1
@@ -57,25 +60,26 @@ powershell -ExecutionPolicy Bypass -File .\download-hemomemo.ps1
 
 ## Verify the download
 
-Keep at least **7 GB free** (2 GB archive/parts + 2.5 GB extracted + temporary
+Keep at least **10 GB free** (2.7 GB archive/parts + 3.1 GiB extracted + temporary
 space). After downloading:
 
 ```powershell
-Get-FileHash .\HemomemoUltra-People-v5.2.0.7z -Algorithm SHA256
-7z t .\HemomemoUltra-People-v5.2.0.7z
+Get-FileHash .\HemomemoUltra-People-v5.3.0.7z.001 -Algorithm SHA256
+Get-FileHash .\HemomemoUltra-People-v5.3.0.7z.002 -Algorithm SHA256
+7z t .\HemomemoUltra-People-v5.3.0.7z.001
 ```
 
 For WinRAR:
 
 ```powershell
-Get-FileHash .\HemomemoUltra-People-v5.2.0.part1.rar -Algorithm SHA256
-Get-FileHash .\HemomemoUltra-People-v5.2.0.part2.rar -Algorithm SHA256
-rar t .\HemomemoUltra-People-v5.2.0.part1.rar
+Get-FileHash .\HemomemoUltra-People-v5.3.0.part1.rar -Algorithm SHA256
+Get-FileHash .\HemomemoUltra-People-v5.3.0.part2.rar -Algorithm SHA256
+rar t .\HemomemoUltra-People-v5.3.0.part1.rar
 ```
 
 `7z t` should report **Everything is Ok**; `rar t` should report **All OK**.
 Compare SHA-256 values with the release page:
-https://github.com/noity0/hemomemo-ai/releases/tag/v5.2.0-people
+https://github.com/noity0/hemomemo-ai/releases/tag/v5.3.0-people
 
 ## Run the built-in checks
 
@@ -94,7 +98,7 @@ All three should exit with code **0**. The API server starts **OFF**; press
 
 - Windows 10/11 (64-bit) recommended; Windows 7/8 may work but is not recommended
 - 4 GB RAM minimum, 8 GB recommended
-- 7 GB free disk space for download + extraction
+- 10 GB free disk space for download + extraction
 - No GPU required; optional GPU accelerates video rendering
 
 See `README.md`, `QANOON.md`, `OWNERSHIP.md` and `LICENSE` for full details.

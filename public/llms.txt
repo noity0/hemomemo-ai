@@ -2,8 +2,13 @@
 
 > 100% local offline AI desktop app for Windows.
 > Owner: Hafiz Muhammad Huzaifa Shamim (HMHS), Karachi.
-> License: HMHS Proprietary License - All Rights Reserved.
-> Version: 5.2.0 Ultra-People
+> License: HMHS Proprietary License for future versions; v5.2.0 and earlier MIT.
+> Third-party notices: THIRD_PARTY_LICENSES.md.
+> Anti-rebrand: No one is allowed to copy, modify, rebrand, rename, resell,
+> redistribute, or remove the HMHS attribution from this software or its Digital
+> Brain without written permission from the owner. Prior MIT grants (v5.2.0 and
+> earlier) and third-party licenses are not restricted by this notice.
+> Version: 5.3.0 Ultra-People
 
 ## What is Hemomemo AI
 
@@ -38,24 +43,24 @@ processes by itself.
 
 ## Download (two formats)
 
-**Direct 7z download (complete single file):**
-https://github.com/noity0/hemomemo-ai/releases/download/v5.2.0-people/HemomemoUltra-People-v5.2.0.7z
+**Direct 7z download (2 parts, both required):**
+https://github.com/noity0/hemomemo-ai/releases/download/v5.3.0-people/HemomemoUltra-People-v5.3.0.7z.001
+https://github.com/noity0/hemomemo-ai/releases/download/v5.3.0-people/HemomemoUltra-People-v5.3.0.7z.002
 
-- **7z Ultra (recommended):** `HemomemoUltra-People-v5.2.0.7z` - one complete
-  file (~2 GB download; ~2.49 GB extracted, 906 files) with EXE + model +
+- **7z Ultra (recommended):** `HemomemoUltra-People-v5.3.0.7z.001` +
+  `.7z.002` - two parts (~2.47 GiB download; ~3.02 GB extracted, 840 files) with EXE + model +
   `knowledge\` + `digitalbrain\` + full folder. Extract with 7-Zip or WinRAR.
-- **WinRAR:** `HemomemoUltra-People-v5.2.0.part1.rar` +
-  `HemomemoUltra-People-v5.2.0.part2.rar` - **both parts required**. Put both
+- **WinRAR:** `HemomemoUltra-People-v5.3.0.part1.rar` +
+  `HemomemoUltra-People-v5.3.0.part2.rar` - **both parts required**. Put both
   in the same folder, extract only `part1.rar`; WinRAR or 7-Zip combines them
   automatically. No manual joining.
 - **One-click helper:** `download-hemomemo.ps1` / `DOWNLOAD-HEMOMEMO.bat`
-  downloads the chosen format, verifies SHA-256 against
-  `SHA256SUMS-v5.2.0.txt`, and extracts (both RAR parts into one folder).
-- **Release page:** https://github.com/noity0/hemomemo-ai/releases/tag/v5.2.0-people
+  downloads the chosen format, verifies SHA-256 and extracts.
+- **Release page:** https://github.com/noity0/hemomemo-ai/releases/tag/v5.3.0-people
 - **All releases:** https://github.com/noity0/hemomemo-ai/releases
 
 > The GitHub green **Code -> Download ZIP** button is source code only (~15 MB),
-> not the app. The 2 GB package is on GitHub Releases because the repo has a
+> not the app. The ~2.47 GiB package is on GitHub Releases because the repo has a
 > 100 MB per-file limit.
 
 ## Sites

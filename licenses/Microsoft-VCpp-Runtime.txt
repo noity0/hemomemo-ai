@@ -1,0 +1,15 @@
+Microsoft Visual C++ Redistributable Runtime
+
+The packaged application includes Microsoft Visual C++ runtime DLLs such as
+VCRUNTIME140.dll, VCRUNTIME140_1.dll and MSVCP140.dll (exact files depend on
+the build). These files are Microsoft redistributable components.
+
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+They are redistributed under the Microsoft Visual C++ Redistributable terms.
+See:
+https://learn.microsoft.com/en-us/visualstudio/releases/2022/redistribution
+https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+
+This notice does not grant any rights beyond Microsoft's terms. The HMHS
+proprietary license does not apply to these Microsoft components.
