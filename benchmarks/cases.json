@@ -1,0 +1,13 @@
+{
+  "suite":"HemoMemo Full-System Benchmark",
+  "suite_version":"1.0.0",
+  "application_version_target":"5.3.0",
+  "cases":[
+    {"id":"math_multiplication","category":"reasoning","language":"English","prompt":"Calculate 17 multiplied by 19. Give the final number clearly.","expected_any":["323"],"notes":"Check the reasoning manually."},
+    {"id":"general_knowledge_capital","category":"knowledge","language":"English","prompt":"What is the capital city of France? Answer in one sentence.","expected_any":["Paris"]},
+    {"id":"science_explanation","category":"knowledge","language":"English","prompt":"Explain photosynthesis in one simple sentence.","expected_any":["sunlight","light energy"]},
+    {"id":"roman_urdu_knowledge","category":"language","language":"Roman Urdu","prompt":"Roman Urdu mein batao: pani ka chemical formula kya hai?","expected_any":["H2O","h2o","water"]},
+    {"id":"science_planet","category":"knowledge","language":"English","prompt":"Which planet is the largest in our solar system?","expected_any":["Jupiter"]},
+    {"id":"instruction_following","category":"instruction_following","language":"English","prompt":"Give exactly three bullet points about why keeping a backup is useful.","expected_any":["backup","data","restore","recover"]}
+  ]
+}
