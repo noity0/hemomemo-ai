@@ -1,5 +1,9 @@
 # ☪ Hemomemo AI - Apna Dimagh (v5.3.0, 100% Local)
 
+> 🔧 **The owner's laptop is under maintenance. No new updates or enhancements will be available for at least 15 days. Please wait.**
+>
+> **Owner ka laptop maintenance par hai. Agle kam az kam 15 din tak naye updates ya enhancements nahi aayenge. Barah-e-karam intezar karein.**
+
 > 🚨 **ZAROORI — Proper app sirf ZIP/7z/RAR package se milega**
 >
 > GitHub ka green **Code → Download ZIP** button **app NAHI deta**. Wo sirf
